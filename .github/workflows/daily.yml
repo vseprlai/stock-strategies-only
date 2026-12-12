@@ -2,8 +2,9 @@ name: V3 Daily Signal
 
 on:
   schedule:
-    # Taiwan time 14:30 = UTC 06:30, after market close.
-    - cron: "30 6 * * 1-5"
+    # Taiwan time 14:43 = UTC 06:43, after market close.
+    # Off-peak minute to avoid GitHub schedule queue delays.
+    - cron: "43 6 * * 1-5"
   workflow_dispatch:
 
 jobs:
